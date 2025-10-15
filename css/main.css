@@ -25,7 +25,7 @@ body{font-family: var(--main-font), sans-serif; line-height: 1.5; font-size: 1.6
 
 #header .btn_ham{background: transparent; cursor: pointer; display: none;}
 
-.dim{position: fixed; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.9); display: none;}
+.dim{position: fixed; left: 0; top: 0; width: 100%; height: 100%; background: rgba(0, 0, 0, 0.8); display: none;}
 .mgnb_wrap{position: fixed; right: -100%; top: 0; width: 80%; height: 100%; background: #eee; padding: 100px 20px 0;}
 .mgnb_wrap .mgnb{border-top: #000 1px solid; border-bottom: #ccc 1px solid; padding: 20px 0;}
 .mgnb_wrap .mgnb > li{color: #000; font-family: var(--sub-font); font-size: 3rem; font-style: italic; padding: 10px 20px;}
@@ -186,4 +186,5 @@ a.btn_more{display: inline-block; text-transform: uppercase; color: var(--main-c
 
 @media (max-width: 700px){
   #footer{font-size: 1.2rem;}
+
 }
